@@ -31,7 +31,7 @@ M=\sqrt{1-t^2}\,I_3+(1-\sqrt{1-t^2})nn^{\mathsf T},
 
 where $`n`$ is a unit vector. The weights sum to one. The common-rotation invariance of $`\chi`$ allows the right unitary $`U`$ to be absorbed as a rotation on the last two specimens. This preserves either timing class. An immediate measurement can be represented by rank-one Kraus operators that prepare a fixed memory input and retain their classical record.
 
-Write $`c=1-\eta`$ and $`T=\operatorname{diag}(\sqrt\eta,\sqrt\eta,\eta)`$. The channel maps a Bloch vector $`r`$ to $`Tr+c e_z`$. After suppressing the factor $`s`$, the three first-register operators are
+Write $`c=1-\eta`$ and $`T=\mathrm{diag}(\sqrt\eta,\sqrt\eta,\eta)`$. The channel maps a Bloch vector $`r`$ to $`Tr+c e_z`$. After suppressing the factor $`s`$, the three first-register operators are
 
 ```math
 B_i=t n_i I+\bigl(TMe_i+t c n_i e_z\bigr)\cdot\sigma.
@@ -98,7 +98,7 @@ To attain the joint value, every nonzero refined effect would have to send the p
 
 ```math
 \mathcal M(r)
-=\operatorname{diag}(\ell,m)\otimes D_r-\mathrm i\sum_i B_i^{\mathsf T}\otimes\sigma_i .
+=\mathrm{diag}(\ell,m)\otimes D_r-\mathrm i\sum_i B_i^{\mathsf T}\otimes\sigma_i .
 ```
 
 The stack cannot vanish for a nonzero $`\psi`$ because the singlet is maximally entangled. Simultaneous rotations about the damping axis preserve $`H`$, so write $`D_r=\sqrt{1-u^2}X+uZ`$ where $`u=r\cdot e_z`$. The diagonal blocks of $`\mathcal M`$ are $`\ell D_r-\mathrm i(t+b)Z`$ and $`mD_r-\mathrm i(t-b)Z`$. The upper and lower off-diagonal blocks are respectively $`-\mathrm i k(X+\mathrm iY)`$ and $`-\mathrm i k(X-\mathrm iY)`$. Expanding and substituting the squared values of $`\ell,m`$ gives
