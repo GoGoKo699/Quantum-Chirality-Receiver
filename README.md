@@ -16,13 +16,17 @@ The decision uses one pass through the source. If the channel crosses the thresh
 | Ideal first-gap qubit | Joint-measurement optimum $`1/2+d/(4\sqrt3)`$ |
 | Depolarizing first-gap qubit | Strict gain at visibility above $`1/\sqrt3`$ |
 | Calibrated unital qubit memory | Strict gain exactly when channel unitarity exceeds $`1/3`$ |
-| Amplitude damping | A staged weak-measurement receiver beats both immediate readout and plain storage for survival $`1/3\lt \eta\lt 1`$ |
+| Amplitude damping | Joint storage through the second gap strictly improves on every staged receiver for $`0\lt\eta\lt1`$ |
 
-The [channel examples](science/memory-channels.md) give two memories with the same average fidelity and different decision scores. The [amplitude-damping construction](science/memory-channels.md#amplitude-damping-rewards-a-weak-first-measurement) is an achievable result for one nonunital family. Its optimum over all instruments is open.
+The [channel examples](science/memory-channels.md) give two memories with the same average fidelity and different decision scores.
+
+## Amplitude damping across the first gap
+
+With one calibrated damping channel across the first gap, the [exact joint score](science/amplitude-damping-frontier.md#score-and-resources) comes from a weak measurement aligned with the damping axis and a final measurement on all three available qubits. At every survival probability between zero and one, this score requires quantum storage through the second gap. The [weighted Bell receiver](science/memory-channels.md#amplitude-damping-rewards-a-weak-first-measurement) uses only a classical record there and beats immediate readout and plain storage when survival exceeds one third.
 
 ## Polarization loss across the first gap
 
-A four-carrier spin-zero memory gives a second exact result. If both polarization transmissivities are positive, a weak first measurement and a staged receiver improve on the classical-first-gap score. At transmissivities $`(x,y)=(0.490,0.509)`$, retaining the two-survivor spin tag beats a receiver that retains every loss mask and may measure jointly in the last slot. The link has zero robust quantum capacity at that spectrum. [Decision theorem](science/flagged-polarization-memory.md) · [Quantum Polarization Loss Coding](https://github.com/GoGoKo699/Quantum-Polarization-Loss-Coding)
+A four-carrier spin-zero memory gives an exact comparison at fixed survival masks. If both polarization transmissivities are positive, a weak first measurement and a staged receiver improve on the classical-first-gap score. At transmissivities $`(x,y)=(0.490,0.509)`$, retaining the two-survivor spin tag beats a receiver that retains every loss mask and may measure jointly in the last slot. The link has zero robust quantum capacity at that spectrum. [Decision theorem](science/flagged-polarization-memory.md) · [Quantum Polarization Loss Coding](https://github.com/GoGoKo699/Quantum-Polarization-Loss-Coding)
 
 ## Read the science
 
@@ -30,7 +34,8 @@ A four-carrier spin-zero memory gives a second exact result. If both polarizatio
 |---|---|
 | [Source and theorem](science/model.md) | The unknown frame, decision task and allowed memory |
 | [Receiver](science/receiver.md) | The two Bell settings and one-qubit feed-forward |
-| [Converse](science/converse.md) | The minimax bound for arbitrary first-slot instruments |
+| [Converse](science/converse.md) | The unital minimax bound for arbitrary first-slot instruments |
+| [Amplitude damping](science/amplitude-damping-frontier.md) | The exact joint score and the strict separation between storage schedules |
 | [Flagged polarization memory](science/flagged-polarization-memory.md) | Exact staged optimum and the value of the two-survivor spin tag |
 | [Related work](references/RELATED_WORK.md) | Prior chirality measurements, noisy storage, and channel unitarity |
 
@@ -46,7 +51,7 @@ python verification/verify.py
 python verification/verify_flagged_polarization.py
 ```
 
-The [verification guide](verification/README.md) describes the finite matrix checks. The [proofs](science/README.md) establish the claims across the stated parameter ranges. The unital-memory theorem assumes a calibrated map. The polarization-memory theorem assumes one common filter with known transmissivities inside a block, with unknown axes. Both assume ideal local operations.
+The [verification guide](verification/README.md) describes the finite matrix checks. The [proofs](science/README.md) establish the claims across the stated parameter ranges. The qubit-memory results use a calibrated channel. The polarization-memory result uses one common filter with known transmissivities and unknown axes. All three settings assume ideal local operations.
 
 ## Purpose and contact
 

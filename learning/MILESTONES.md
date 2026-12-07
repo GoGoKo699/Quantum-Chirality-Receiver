@@ -1,6 +1,6 @@
 # Project understanding map
 
-These 30 milestones trace a three-arrival handedness decision from single-qubit measurements to the exact scores for unital noise and for a flagged polarization memory. The [Bartlett–Rudolph–Spekkens bridge](BARTLETT_RUDOLPH_SPEKKENS_BRIDGE.md) introduces the common source and connects its rotation twirl and spin decompositions to both receivers.
+These 30 milestones trace a three-arrival handedness decision from single-qubit measurements to the exact scores for unital noise, joint readout after amplitude damping, and a flagged polarization memory. The [Bartlett–Rudolph–Spekkens bridge](BARTLETT_RUDOLPH_SPEKKENS_BRIDGE.md) introduces the common source and connects its rotation twirl and spin decompositions to the receiver comparisons.
 
 | Phase | Milestones | Scientific connection |
 |---|---|---|
@@ -9,7 +9,7 @@ These 30 milestones trace a three-arrival handedness decision from single-qubit 
 | Narrative/innovation | [M13](#m13-the-chirality-operator)–[M16](#m16-the-first-gap-matters) | Observable, ideal reference score, and first-gap separation |
 | Narrative/innovation | [M17](#m17-principal-memory-axes)–[M22](#m22-cyclically-aligning-the-principal-axes) | Timed Bell receiver for arbitrary known unital noise |
 | Narrative/innovation | [M23](#m23-refining-the-first-slot-instrument)–[M26](#m26-the-exact-minimax-score) | Bound for every first-slot instrument and the exact score |
-| Narrative/innovation | [M27](#m27-interpreting-the-threshold)–[M30](#m30-the-complete-result) | Channel thresholds, storage schedules, and spin tags |
+| Narrative/innovation | [M27](#m27-interpreting-the-threshold)–[M30](#m30-the-complete-result) | Channel thresholds, timing under amplitude damping, and spin tags |
 
 ## Phase I · Background and preliminaries
 
@@ -347,21 +347,21 @@ These 30 milestones trace a three-arrival handedness decision from single-qubit 
 
 **Prerequisites.** [M12](#m12-the-full-receiver-model), [M16](#m16-the-first-gap-matters), [M18](#m18-one-bell-measurement-on-the-first-pair), [M19](#m19-the-last-measurement-axis), [M26](#m26-the-exact-minimax-score).
 
-**Conceptual connection.** Translate the score separation into a specific requirement on when storage is useful and what may be discarded.
+**Conceptual connection.** Identify when each strategy consumes the first pair. Use the damping comparison to see how keeping that pair through slot three can change the optimal score.
 
-**Source pointers.** [Model](../science/model.md) · [Receiver](../science/receiver.md) · [Optimal staged measurement](../science/flagged-polarization-memory.md#optimal-staged-measurement-of-the-recovered-qubit)
+**Source pointers.** [Model](../science/model.md) · [Receiver](../science/receiver.md) · [Joint damping receiver](../science/amplitude-damping-frontier.md#joint-receiver) · [Optimal staged measurement](../science/flagged-polarization-memory.md#optimal-staged-measurement-of-the-recovered-qubit)
 
 ### M29 Amplitude damping and weak measurement
 
-**Central question.** What changes when the memory moves the center of the Bloch ball?
+**Central question.** When does a shift of the Bloch ball make a classical second gap costly?
 
-**Understanding target.** Interpret amplitude damping as an affine Bloch map. A weak measurement supplies a recorded branch and lets its output align with that translation. Explain the constructive improvement for survival probabilities between one third and one.
+**Understanding target.** Use the affine Bloch map and the branch coefficient to explain why the best first filter for joint readout aligns with the damping axis. Evaluate the scalar maximization at survival $`2/5`$ and compare with the achievable Bell score.
 
 **Prerequisites.** [M07](#m07-a-noisy-qubit-channel), [M08](#m08-a-measurement-with-a-retained-output), [M21](#m21-tracking-the-observable-back-through-memory), [M25](#m25-bounding-every-branch), [M27](#m27-interpreting-the-threshold).
 
-**Conceptual connection.** Locate the dependence of the exact endpoint optimization on the unital assumption, and distinguish the demonstrated construction from an optimum for general nonunital noise.
+**Conceptual connection.** Explain why the staged receiver would have to distinguish the two Helstrom sign spaces after its first pair measurement. Use the determinant argument to rule out that equality for every interior survival probability.
 
-**Source pointers.** [Memory channels](../science/memory-channels.md)
+**Source pointers.** [Staged construction](../science/memory-channels.md#amplitude-damping-rewards-a-weak-first-measurement) · [Exact joint score and strict timing separation](../science/amplitude-damping-frontier.md)
 
 ### M30 The complete result
 

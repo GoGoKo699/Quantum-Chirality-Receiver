@@ -64,26 +64,4 @@ These formulas establish an achievable family for amplitude damping, including a
 
 ## Allowing coherent storage across the second gap
 
-The same first instrument gives a stronger comparison when the receiver may retain its memory output and the second specimen until the third arrives. After the negative-branch rotations, each branch of the twirled difference is proportional to
-
-```math
-H=w_x X\otimes A_x+w_y Y\otimes A_y+
-(tI+bZ)\otimes A_z,\qquad b=\eta+ct .
-```
-
-Branchwise Helstrom readout is now available as a joint measurement. The [singlet-triplet identity](converse.md#the-singlet-and-triplet-blocks) gives a success probability $`1/2+df(t)/24`$ under the rotational prior, with
-
-```math
-f(t)=\sqrt{a+2tb}+\sqrt{a-2tb},
-\qquad a=2\eta(1-t^2)+t^2+b^2 .
-```
-
-The decision effect of this readout may be chosen as the sign of $`H`$, with zero assigned to its kernel by a fair coin. It is odd under complex conjugation because $`\overline{H}=-H`$ in the computational basis. The channel, first-stage Kraus operators, and negative-branch rotations are real in that basis, so the decision observable pulled back to the original inputs is also odd. Common proper-rotation averaging preserves the success under the rotational prior and projects this observable onto a multiple of $`\chi`$. Indeed identity and pair correlations are the invariant terms of degrees zero and two in the Pauli expansion, and all are even under conjugation. This yields the same score pointwise.
-
-For $`\eta>0`$, choose $`t\lt 1`$ sufficiently close to one. Then
-
-```math
-a-1-t^2b^2=(1-t^2)(2\eta+b^2-1)>0
-```
-
-since $`b\to1`$ as $`t\to1`$. This implies $`f(t)>2`$. If $`a>2`$ the implication follows from $`f(t)^2\geq2a`$. If $`a\leq2`$ the positive expression gives $`a^2-4t^2b^2>(2-a)^2`$, and squaring $`f(t)`$ again proves the claim. Thus this relaxed receiver improves on the classical score at every positive survival probability. The exact nonunital tradeoff between the two arrival gaps remains open.
+The [amplitude-damping frontier](amplitude-damping-frontier.md) optimizes the joint readout over every first-slot instrument. It uses the same two-outcome filter with a calibrated strength that maximizes the joint score, then stores the channel output and the second specimen until the third arrives. This raises the score above the staged optimum for every interior survival probability.
