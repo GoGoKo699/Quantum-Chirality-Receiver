@@ -272,11 +272,77 @@ def check_amplitude_damping():
     print("Amplitude-damping pullback, optimized staged lower bound and relaxed late-storage examples passed.")
 
 
+def joint_damping_coefficient(eta, strength, axis_height):
+    shift = 1 - eta
+    p = (eta - eta * shift * axis_height**2
+         + 2 * strength * shift * eta * axis_height + strength**2 * shift**2)
+    transverse = (1 - strength**2) * (eta + eta**2 + eta * shift * axis_height**2)
+    return np.hypot(np.sqrt(transverse), strength + np.sqrt(p)) / 2 + (
+        np.hypot(np.sqrt(transverse), strength - np.sqrt(p)) / 2
+    )
+
+
+def check_damping_frontier():
+    damping_axis = np.array([0, 0, 1])
+    matched_sign = kron(I, X, X)
+    chirality_operator = chirality()
+    strengths = (0.13, 0.4, 0.71, 0.985)
+    for eta in (0.01, 0.1, 0.2, 0.4, 0.6, 0.9, 0.99):
+        matrix, shift = amplitude_damping(eta)
+        for strength in strengths:
+            coefficient = joint_damping_coefficient(eta, strength, 1)
+            for axis_height in np.linspace(-1, 1, 11):
+                axis = np.array([np.sqrt(1 - axis_height**2), 0, axis_height])
+                tilted = branch_chirality(filtered_branch(strength, axis), matrix, shift)
+                predicted = joint_damping_coefficient(eta, strength, axis_height)
+                np.testing.assert_allclose(trace_norm(tilted) / 8, predicted, atol=TOL, rtol=0)
+                assert predicted <= coefficient + TOL
+
+            k = np.sqrt(eta * (1 - strength**2))
+            b = eta + (1 - eta) * strength
+            ell = np.hypot(np.sqrt(2) * k, strength + b)
+            m = np.hypot(np.sqrt(2) * k, strength - b)
+            positive = filtered_branch(strength, damping_axis) / np.sqrt(2)
+            negative = positive @ X
+            operator = branch_chirality(filtered_branch(strength, damping_axis), matrix, shift)
+            spectrum, eigenvectors = np.linalg.eigh(operator)
+            np.testing.assert_allclose(spectrum, [-2 * ell, -2 * m, 0, 0, 0, 0, 2 * m, 2 * ell],
+                                       atol=TOL, rtol=0)
+            indicator = np.sign(spectrum) * (np.abs(spectrum) > TOL)
+            readout = (eigenvectors * indicator) @ eigenvectors.conj().T
+            pulled = sum(
+                pull_back_first(op, lambda x: op_k.conj().T @ adjoint_channel(x, matrix, shift) @ op_k)
+                for op, op_k in ((readout, positive), (matched_sign @ readout @ matched_sign, negative))
+            )
+            np.testing.assert_allclose(pulled.conj(), -pulled, atol=TOL, rtol=0)
+            np.testing.assert_allclose(np.trace(pulled @ chirality_operator), 8 * coefficient,
+                                       atol=TOL, rtol=0)
+
+            memory_blocks = (k * PAULI[0], k * PAULI[1], strength * I + b * Z)
+            mixed_term = sum(kron(block.T, pauli) for block, pauli in zip(memory_blocks, PAULI))
+            positive_term = eta * (1 - eta) * (1 - strength)**2
+            for u in np.linspace(-1, 1, 13):
+                observable = np.sqrt(1 - u * u) * X + u * Z
+                saturation = kron(np.diag([ell, m]), observable) - 1j * mixed_term
+                determinant = 4 * (k*k - ell*m*u*u) * positive_term - 8j * b*k*k*u * (ell - m)
+                np.testing.assert_allclose(np.linalg.det(saturation), determinant, atol=TOL, rtol=0)
+                assert abs(determinant) > 0
+
+    fine_grid = np.linspace(0, 1, 100001)
+    sample = joint_damping_coefficient(0.4, fine_grid, 1)
+    optimum = np.argmax(sample)
+    np.testing.assert_allclose(sample[optimum], 1.153526183581, atol=1e-9, rtol=0)
+    assert abs(fine_grid[optimum] - 0.777855) < 1e-5
+    assert sample[optimum] > np.sqrt(12 / 11)
+    print("Amplitude-damping joint score, axis comparison, pullback and staged determinant passed.")
+
+
 def main():
     check_twirl_and_spectrum()
     check_classical_benchmark()
     check_unital_channels()
     check_amplitude_damping()
+    check_damping_frontier()
 
 
 if __name__ == "__main__":

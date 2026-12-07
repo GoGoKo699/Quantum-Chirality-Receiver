@@ -14,9 +14,13 @@ The fixed-seed script checks these identities in matrices of size 2, 4, and 8.
 - The classical Pauli receiver and the conditional trace norm for sample first-slot effects. The equal-fidelity example independently checks that two idealized channels at average fidelity $`3/4`$ fall on opposite sides of the threshold.
 - The unital converse with 1,944 Kraus branches, including the endpoints and random partial measurements, across 648 channel spectra in rotated frames. The spectral samples come from fixed boundary cases and a reproducible set of Pauli-channel mixtures.
 - Both parity choices of the Bell measurement, its rank-one projectors, and the weighted final-spin measurement. The cyclic pullback is checked for each of the 647 nonzero channel spectra.
-- The staged amplitude-damping lower bound by direct pullback of the branch-conditioned readout and explicit common input rotations. It also checks sample cases of the later-joint-access construction that beats the classical benchmark.
+- The staged amplitude-damping lower bound by direct pullback of the branch-conditioned readout and explicit common input rotations.
 
 The [scientific account](../science/README.md) gives the analytic arguments for the full parameter ranges. The finite floating-point checks use a tolerance of $`10^{-11}`$.
+
+## Amplitude damping
+
+The first verifier checks the tilted-filter trace-norm formula and the damping-axis maximization on a fixed grid. It compares the two nonzero positive and negative eigenvalues with direct diagonalization and checks the determinant in the staged saturation criterion, including equatorial and axial last-slot directions. It also reconstructs the pullback of the aligned joint receiver and checks the worked survival example. The [frontier proof](../science/amplitude-damping-frontier.md) establishes the strict second-gap separation for every interior survival probability.
 
 ## Flagged polarization loss
 

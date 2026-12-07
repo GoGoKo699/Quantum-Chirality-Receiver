@@ -1,6 +1,6 @@
 # Related work
 
-The experiment asks for a single handedness bit from three product qubits arriving in a fixed order. One calibrated unital qubit channel is available across the first arrival gap. The receiver reaches the exact worst-case discrimination score using only a classical record across the second gap. The upper bound permits arbitrary early instruments and coherent access to both later registers. The bibliography below locates the ingredients behind the measurement and the closest precedents for that resource comparison.
+The experiment asks for a single handedness bit from three product qubits arriving in a fixed order. The memory across the first arrival gap is a calibrated qubit channel. For unital channels, the receiver reaches the exact worst-case discrimination score using only a classical record across the second gap. For amplitude damping, the exact joint score requires quantum storage through that gap at every survival probability between zero and one. The bibliography below locates the ingredients behind the measurement and the closest precedents for that resource comparison.
 
 | Work | Established ingredient | Connection to the receiver |
 | --- | --- | --- |
@@ -24,6 +24,12 @@ For single-qubit density operators with Bloch vectors $`r_1,r_2,r_3`$, the imagi
 Oszmaniec, Brod and Galvão give the general cycle-test route to complex Bargmann invariants for pure and mixed states. The handedness receiver reads the sign of this same imaginary part from three consecutive specimens. Simonov, Wagner and Galvão use partial classical descriptions to evaluate longer invariants with fewer supplied states. Those descriptions provide an additional resource for their measurement design. Li, Wagner and Zhang show that pair overlaps suffice to test coplanarity. Triples with the same pairwise Gram matrix can have the same nonzero volume magnitude and opposite signs, so distinguishing the sign requires information beyond these overlaps. [Oszmaniec et al., New J. Phys. 26, 013053 (2024)](https://doi.org/10.1088/1367-2630/ad1a27) · [Simonov et al., Phys. Rev. A 112, 062435 (2025)](https://doi.org/10.1103/mrpz-xq28) · [Li et al., Phys. Rev. A 113, 012428 (2026)](https://doi.org/10.1103/tpgw-v6ht)
 
 Collins et al. encode spatial parity in rotationally invariant physical states. Here the label is the orientation of three ordered Bloch vectors under common proper rotations in a Pauli frame. The distinction matters for physical implementations in which the Bloch components are axial spin coordinates. [Phys. Rev. A 72, 022304 (2005)](https://doi.org/10.1103/PhysRevA.72.022304)
+
+## Amplitude damping and the second gap
+
+The [second-gap proof](../science/amplitude-damping-frontier.md) combines the chirality twirl with a channel-specific Helstrom calculation. Reascos et al. give joint chirality readouts using coherent access to all spins. Wehner, Schaffner and Terhal optimize partial measurements before depolarizing storage for a late classical basis label. Here the affine shift singles out a filter axis, and the receiver has to decide whether it can release the first pair before the last quantum specimen arrives.
+
+Walgate et al. show that local measurements can distinguish any two orthogonal pure states perfectly. Walgate and Hardy characterize exact local discrimination of orthogonal states on a qubit and a larger system when the qubit is measured first. Matthews, Wehner and Winter put restricted and unrestricted discrimination biases in a common norm framework. The present timing constraint measures the dimension-four pair first. The rank-two sign spaces of the damping branch require simultaneous discrimination of their supports, which gives the nonzero determinant in the staged converse. [Walgate et al.](https://doi.org/10.1103/PhysRevLett.85.4972) · [Walgate and Hardy](https://doi.org/10.1103/PhysRevLett.89.147901) · [Matthews, Wehner and Winter](https://doi.org/10.1007/s00220-009-0890-5)
 
 ## Polarization loss and spin tags
 

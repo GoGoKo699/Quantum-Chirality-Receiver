@@ -8,6 +8,8 @@ Write $`\rho(r)=(I+r\cdot\sigma)/2`$, with $`\sigma=(X,Y,Z)`$ and $`\lVert r\rVe
 
 Across the first gap, all retained quantum information passes through at most one use of the specified, calibrated qubit memory channel. The first-stage instrument may depend on classical randomness and produce a classical outcome. The channel and within-slot operations are fixed in the receiver's frame. All within-slot operations and the subsequent readout are ideal in the model. The theorem permits unlimited coherent storage across the second gap in its upper bound. An attaining receiver uses only classical records there.
 
+The [amplitude-damping comparison](amplitude-damping-frontier.md) uses the same arrivals and scoring with one specified nonunital channel. There the joint and staged second-gap schedules have different optima at every interior survival probability.
+
 The unital memory channel $`\mathcal N`$ has real Bloch matrix $`T`$, defined by
 
 ```math
@@ -41,4 +43,4 @@ For a binary measurement with outcomes $`+1,-1`$ and effects $`E_+,E_-`$, write 
 
 Its product-state expectation is the signed volume $`V`$. The exact receivers realize observables proportional to $`\chi`$ on the original input. For $`D=\alpha\chi`$, their probability of a correct decision is $`(1+\alpha|V|)/2`$ at each eligible triple. In the spin-operator convention $`S=\sigma/2`$, the conventional scalar-spin-chirality observable is $`\chi/8`$. See [related work](../references/RELATED_WORK.md) for the known spectral and measurement identities.
 
-The [converse](converse.md) derives the upper bound over quantum instruments. The [receiver](receiver.md) gives the attaining measurements, settings, and timing. The [channel examples](memory-channels.md) interpret the threshold and exhibit a weak-measurement protocol for amplitude damping.
+The [converse](converse.md) derives the upper bound over quantum instruments. The [receiver](receiver.md) gives the attaining measurements, settings, and timing. The [channel examples](memory-channels.md) interpret the threshold and construct a staged weak-measurement protocol for amplitude damping. The [damping frontier](amplitude-damping-frontier.md) gives the corresponding exact joint result.

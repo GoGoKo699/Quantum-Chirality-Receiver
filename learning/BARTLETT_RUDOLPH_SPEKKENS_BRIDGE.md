@@ -19,6 +19,12 @@ The review supplies the symmetry tools. The score and the measurement sequence f
 
 Take ordered unit Bloch vectors $`(e_x,e_y,e_z)`$ and $`(e_x,e_y,-e_z)`$. They have volumes $`+1`$ and $`-1`$, and each pair of distinct vectors is orthogonal. A proper rotation leaves the volume invariant. To recover the sign, the classical receiver chooses one of the six ordered permutations of the three axes uniformly, measures in sequence, and reports the product of the measured signs times the permutation parity. For the listed orientations, one setting reveals the sign with certainty and the others give fair decisions. The score is $`1/2+1/12`$. The [staged Bell receiver](../science/receiver.md) improves this score with ideal storage before the second arrival.
 
+## What has to stay coherent after the second arrival
+
+Keep the same two mirror alternatives and let the first-gap memory be amplitude damping with survival $`2/5`$. The weak first measurement records a classical outcome and aligns the retained qubit with the damping axis. A Bell measurement on the first pair then gives an achievable coefficient $`\sqrt{12/11}`$ with only a classical second gap. Keeping the first pair until the last arrival instead gives the exact joint coefficient, about $`1.153526`$.
+
+Use the twirl in § II.C of the review to check that the joint readout works for every orientation. Then use the [sign-space argument](../science/amplitude-damping-frontier.md#why-a-classical-second-gap-loses) to see what fails if the first pair must be read out early. Compare the two rank-two sign spaces with a pair of orthogonal pure states.
+
 ## Two survivors and one classical bit
 
 For the filter with transmissivities $`x=0.490`$ and $`y=0.509`$, every run uses four carriers to try to retain the first specimen. When two carriers survive, the decoder can read their spin. With the survival mask fixed, the singlet and triplet tags reveal two rank-one logical effects. If only the mask is retained, the two effects are summed. The sum can still provide partial information because the filter is anisotropic.
