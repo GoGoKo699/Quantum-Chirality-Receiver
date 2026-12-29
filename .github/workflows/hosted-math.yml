@@ -76,6 +76,32 @@ jobs:
               exit "$status"
             fi
           }
+      - name: Supplement full pages with overlapping browser views
+        run: |
+          export NODE_PATH="$RUNNER_TEMP/math-runtime/node_modules"
+          mkdir -p "$RUNNER_TEMP/overlap"
+          node <<'JS'
+          const {chromium}=require('playwright')
+          ;(async()=>{
+            const b=await chromium.launch()
+            try {
+              for(const width of [760,1440]) for(const name of ["learning/MILESTONES.md"]) {
+                const p=await b.newPage({viewport:{width,height:1000}})
+                const url='https://github.com/GoGoKo699/Quantum-Chirality-Receiver/blob/4e03d02243d383300d6411461cb75f33efdfe8c1/'+name
+                const r=await p.goto(url,{waitUntil:'domcontentloaded'})
+                if(r.status()!==200)throw Error('page unavailable')
+                await p.locator('article.markdown-body').first().waitFor({state:'visible'})
+                await p.waitForTimeout(2000)
+                for(const y of [0,230]) {
+                  await p.evaluate(y=>window.scrollTo(0,y),y)
+                  await p.waitForTimeout(600)
+                  await p.screenshot({path:process.env.RUNNER_TEMP+'/overlap/'+name.replaceAll('/','-')+'-'+width+'-'+y+'.png'})
+                }
+                await p.close()
+              }
+            } finally {await b.close()}
+          })()
+          JS
       - name: Retain actual captures and comparison reports
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
@@ -84,5 +110,6 @@ jobs:
           path: |
             ${{ runner.temp }}/hosted-math
             ${{ runner.temp }}/hosted-math-first
+            ${{ runner.temp }}/overlap
           if-no-files-found: error
           retention-days: 14
