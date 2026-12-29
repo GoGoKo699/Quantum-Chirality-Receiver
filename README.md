@@ -2,7 +2,17 @@
 
 **How much quantum memory does a receiver need to tell whether three arriving qubits form a right-handed or left-handed Bloch triad?**
 
-The source sends one specimen of each qubit in order. Their Bloch vectors share an unknown orientation. The receiver reports the sign of their scalar triple product. For absolute volume $`d\gt 0`$ and a calibrated unital qubit memory with Bloch matrix $`T`$, the exact worst-case success probability is
+The source sends one specimen of each qubit in order. Their Bloch vectors share an unknown orientation. The receiver reports the sign of their scalar triple product. For **any calibrated qubit memory**, the [joint readout test](science/affine-memory.md) depends on the linear part of the channel and the direction in which it moves the center of the Bloch ball. With Bloch action $`r\mapsto Tr+c`$, a strict gain over a classical first record is possible exactly when
+
+```math
+\lVert T\rVert_F^2+\lVert c\rVert^2+2\lVert T^{\mathsf T}c\rVert\gt1.
+```
+
+The receiver uses a two-outcome filter before storage and may keep the first pair until the third arrival. Turning a drift of length 0.22 from one principal axis to another [switches the gain off](science/affine-memory.md#same-contraction-opposite-decisions) at unchanged contractions.
+
+## When the memory preserves the center
+
+For absolute volume $`d\gt 0`$ and a calibrated unital qubit memory with Bloch matrix $`T`$, the exact worst-case success probability is
 
 ```math
 P^\star(d,T)=\frac12+\frac d{12}\max\{1,\lVert T\rVert_F\}.
@@ -33,6 +43,7 @@ A four-carrier spin-zero memory gives an exact comparison at fixed survival mask
 | Start here | What it covers |
 |---|---|
 | [Source and theorem](science/model.md) | The unknown frame, decision task and allowed memory |
+| [All affine memories](science/affine-memory.md) | Exact joint score, strict gain criterion and drift example |
 | [Receiver](science/receiver.md) | The two Bell settings and one-qubit feed-forward |
 | [Converse](science/converse.md) | The unital minimax bound for arbitrary first-slot instruments |
 | [Amplitude damping](science/amplitude-damping-frontier.md) | The exact joint score and the strict separation between storage schedules |
@@ -48,6 +59,7 @@ The [learning route](learning/README.md) uses Bartlett, Rudolph and Spekkens's *
 ```sh
 python -m pip install -r verification/requirements.txt
 python verification/verify.py
+python verification/verify_affine.py
 python verification/verify_flagged_polarization.py
 ```
 

@@ -16,7 +16,7 @@ H_{\mathrm j}(\eta)&=\max_{0\le t\le1}g_\eta(t).
 \end{aligned}
 ```
 
-For $`0<\eta<1`$ the optimum is strictly above both immediate measurement and plain storage, and the staged minimax probability is strictly smaller than the joint probability. For a promise $`|V|\ge d`$ the same conclusions hold, with least volume $`d`$. At $`\eta=0`$ the two timing classes both attain the immediate-measurement coefficient of one. At $`\eta=1`$ they both attain the ideal coefficient $`\sqrt3`$.
+For $`0\lt\eta\lt1`$ the optimum is strictly above both immediate measurement and plain storage, and the staged minimax probability is strictly smaller than the joint probability. For a promise $`|V|\ge d`$ the same conclusions hold, with least volume $`d`$. At $`\eta=0`$ the two timing classes both attain the immediate-measurement coefficient of one. At $`\eta=1`$ they both attain the ideal coefficient $`\sqrt3`$.
 
 At $`\eta=2/5`$, for example, the joint coefficient is about $`1.153526`$, attained at strength about $`0.777855`$. Immediate measurement gives one. The [weighted Bell receiver](memory-channels.md#amplitude-damping-rewards-a-weak-first-measurement) attains $`\sqrt{12/11}`$ with a classical second gap. Its score is a lower bound on the staged optimum.
 
@@ -58,9 +58,9 @@ R=(1-t^2)(\eta+\eta^2+\eta c z^2),\qquad
 p=\eta-\eta c z^2+2tc\eta z+t^2c^2.
 ```
 
-The first expression for $`g(t,n)`$ increases with $`R`$ and is nondecreasing in $`\sqrt p`$ by even convexity as a function of $`\sqrt p`$. Replacing $`z`$ by $`|z|`$ leaves $`R`$ unchanged and can only increase $`p`$. On $`[0,t]`$, both $`R`$ and $`p`$ increase. On $`[t,1]`$, $`a`$ increases with derivative $`2tc\eta(1-tz)`$, while $`p`$ decreases. The expression for $`g(t,n)^2`$ then increases. For $`0<\eta,t<1`$ these comparisons make the axis $`n=e_z`$ the unique optimum. For $`t=0`$ the axis drops out. For $`t=1`$ the coefficient is one, since $`R=0`$ and the channel maps a unit Bloch vector inside the unit ball. The aligned branch gives the formula for $`g_\eta(t)`$.
+The first expression for $`g(t,n)`$ increases with $`R`$ and is nondecreasing in $`\sqrt p`$ by even convexity as a function of $`\sqrt p`$. Replacing $`z`$ by $`|z|`$ leaves $`R`$ unchanged and can only increase $`p`$. On $`[0,t]`$, both $`R`$ and $`p`$ increase. On $`[t,1]`$, $`a`$ increases with derivative $`2tc\eta(1-tz)`$, while $`p`$ decreases. The expression for $`g(t,n)^2`$ then increases. For $`0\lt\eta,t\lt1`$ these comparisons make the axis $`n=e_z`$ the unique optimum. For $`t=0`$ the axis drops out. For $`t=1`$ the coefficient is one, since $`R=0`$ and the channel maps a unit Bloch vector inside the unit ball. The aligned branch gives the formula for $`g_\eta(t)`$.
 
-For $`0<\eta<1`$, every maximizing strength is interior. At $`t=0`$, the derivative is $`\eta(1-\eta)/\sqrt{2\eta+\eta^2}>0`$. As $`t`$ approaches one from below, the second square root is $`2\sqrt{\eta(1-t)}+O((1-t)^{3/2})`$ and the first is $`2+O(1-t)`$. Thus strengths just below one improve on the value at one.
+For $`0\lt\eta\lt1`$, every maximizing strength is interior. At $`t=0`$, the derivative is $`\eta(1-\eta)/\sqrt{2\eta+\eta^2}>0`$. As $`t`$ approaches one from below, the second square root is $`2\sqrt{\eta(1-t)}+O((1-t)^{3/2})`$ and the first is $`2+O(1-t)`$. Thus strengths just below one improve on the value at one.
 
 ## Joint receiver
 

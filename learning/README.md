@@ -11,3 +11,5 @@ Start with three qubits, each prepared once and delivered in sequence. Their Blo
 The milestones move from one-qubit states and measurements through the two temporal gaps. [M29](MILESTONES.md#m29-amplitude-damping-and-weak-measurement) uses amplitude damping to ask when the second gap itself needs quantum storage.
 
 The earlier [linear algebra and discrimination notes](WATROUS_BRIDGE.md) give additional examples for the unital theorem.
+
+[M27](MILESTONES.md#m27-interpreting-the-threshold) and the [bias example](BARTLETT_RUDOLPH_SPEKKENS_BRIDGE.md#a-bias-that-survives-averaging) extend the analysis to calibrated channels that shift the Bloch-ball center.

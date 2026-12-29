@@ -4,10 +4,13 @@
 
 For volume magnitude d and a known unital first-gap memory with Bloch matrix T, the exact finite minimax success is 1/2 + (d/12) max(1, ||T||_F). The lower bound is pointwise in the source orientation. The upper bound allows arbitrary classical side records and unlimited later coherent storage. The attaining receiver uses two possible Bell settings on the first pair and single-qubit feed-forward on the final specimen, with only classical storage across the second gap. With amplitude damping across the first gap, an aligned weak first measurement and a joint final readout attain the exact minimax score. Every interior damping survival gives a strict advantage over access with a classical second gap.
 
+For general calibrated affine storage, arbitrary joint readout wins precisely when ||T||_F² + ||c||² + 2||Tᵀc|| > 1. Equal contractions and drift lengths can lie on opposite sides. A shift can reward partial measurement before storage. Whether a staged readout can attain this joint score depends on the channel.
+
 ## Scientific account
 
 - [Orientation and theorem](science/model.md) defines the ordered product input, shared unknown frame, and allowed memory.
 - [Exact converse](science/converse.md) gives the rotation average, early classical-storage bound, and arbitrary-instrument proof for unital memory.
+- [Affine memory](science/affine-memory.md) gives the joint minimax formula and shows why no pairwise overlaps bias the signed readout.
 - [Staged receiver](science/receiver.md) gives the weighted Bell measurement, readout, and physical timing.
 - [Channel examples](science/memory-channels.md) give the unital examples and the achievable staged amplitude-damping score.
 - [Amplitude-damping frontier](science/amplitude-damping-frontier.md) proves the exact joint score over arbitrary first-slot instruments and the strict timing separation.
