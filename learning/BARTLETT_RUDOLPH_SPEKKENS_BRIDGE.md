@@ -19,6 +19,10 @@ The review supplies the symmetry tools. The score and the measurement sequence f
 
 Take ordered unit Bloch vectors $`(e_x,e_y,e_z)`$ and $`(e_x,e_y,-e_z)`$. They have volumes $`+1`$ and $`-1`$, and each pair of distinct vectors is orthogonal. A proper rotation leaves the volume invariant. To recover the sign, the classical receiver chooses one of the six ordered permutations of the three axes uniformly, measures in sequence, and reports the product of the measured signs times the permutation parity. For the listed orientations, one setting reveals the sign with certainty and the others give fair decisions. The score is $`1/2+1/12`$. The [staged Bell receiver](../science/receiver.md) improves this score with ideal storage before the second arrival.
 
+## Which systems rotate together?
+
+Apply § II.C to the [three channel outputs](../science/channel-outputs.md). The device rotates at both ports while the prepared probes stay fixed in the laboratory. First average the hidden device frame. Then imagine applying a fresh common random rotation to the three outputs before readout. The second average leaves the mirror-triple difference unchanged and annihilates the channel difference. Use the determinant calculation to identify which information is lost. At visibility 0.75 this distinction changes the decision about storing the first output.
+
 ## What has to stay coherent after the second arrival
 
 Keep the same two mirror alternatives and let the first-gap memory be amplitude damping with survival $`2/5`$. The weak first measurement records a classical outcome and aligns the retained qubit with the damping axis. A Bell measurement on the first pair then gives an achievable coefficient $`\sqrt{12/11}`$ with only a classical second gap. Keeping the first pair until the last arrival instead gives the exact joint coefficient, about $`1.153526`$.

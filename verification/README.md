@@ -7,6 +7,7 @@ python -m pip install -r verification/requirements.txt
 python verification/verify.py
 python verification/verify_affine.py
 python verification/verify_flagged_polarization.py
+python verification/verify_channel_outputs.py
 ```
 
 The fixed-seed script checks these identities in matrices of size 2, 4, and 8.
@@ -30,3 +31,9 @@ The [polarization verifier](verify_flagged_polarization.py) checks the decoded l
 ## Affine qubit storage
 
 The [affine verifier](verify_affine.py) diagonalizes eight-dimensional operators built directly from the channels and filters. It checks both branches separately for swap parity, pair leakage and chirality response on 64 fixed-seed physical channels and singular cases. The [matched contractions](../science/affine-memory.md#same-contraction-opposite-decisions) give statistics 1.0589 and 0.8829 with witness coefficients 1.00711484 and 0.99175317. The second coefficient describes that one filter. The optimal coefficient there is one, by the theorem. Numerical tolerances apply to matrix identities only.
+
+## Three channel outputs
+
+The [channel verifier](verify_channel_outputs.py) integrates the two physical output ensembles directly. Its Euler-angle quadrature uses eight azimuths for each outer rotation and four Gauss–Legendre nodes for the cosine of the middle angle. Entries have degree at most six in rotation elements. The azimuth sums select zero Fourier modes. The remaining even powers of the middle sine reduce to a polynomial of degree at most six in the cosine.
+
+The checks compare two channel scales, test the chirality moments, reproduce both endpoint scores and sample partial first measurements. The [channel comparison](../science/channel-outputs.md) links to the optimization proof. Sampling alone gives no upper bound.

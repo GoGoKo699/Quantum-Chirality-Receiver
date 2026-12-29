@@ -38,6 +38,10 @@ With one calibrated damping channel across the first gap, the [exact joint score
 
 A four-carrier spin-zero memory gives an exact comparison at fixed survival masks. If both polarization transmissivities are positive, a weak first measurement and a staged receiver improve on the classical-first-gap score. At transmissivities $`(x,y)=(0.490,0.509)`$, retaining the two-survivor spin tag beats a receiver that retains every loss mask and may measure jointly in the last slot. The link has zero robust quantum capacity at that spectrum. [Decision theorem](science/flagged-polarization-memory.md) · [Quantum Polarization Loss Coding](https://github.com/GoGoKo699/Quantum-Polarization-Loss-Coding)
 
+## Three outputs from a hidden channel
+
+At visibility 0.75 a depolarizing qubit helps with a mirror triple. In the three-call experiment from [Qubit Channel Handedness](https://github.com/GoGoKo699/Qubit-Channel-Handedness), the same memory only ties a classical first record. The [channel-output analysis](science/channel-outputs.md) shows why the chirality measurement misses the sign and how fixed product probes raise the threshold to approximately 0.870698568.
+
 ## Read the science
 
 | Start here | What it covers |
@@ -61,6 +65,7 @@ python -m pip install -r verification/requirements.txt
 python verification/verify.py
 python verification/verify_affine.py
 python verification/verify_flagged_polarization.py
+python verification/verify_channel_outputs.py
 ```
 
 The [verification guide](verification/README.md) describes the finite matrix checks. The [proofs](science/README.md) establish the claims across the stated parameter ranges. The qubit-memory results use a calibrated channel. The polarization-memory result uses one common filter with known transmissivities and unknown axes. All three settings assume ideal local operations.
