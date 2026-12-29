@@ -43,3 +43,7 @@ Bartlett, Rudolph and Spekkens give the collective rotation twirl and rotation-i
 - **Quantum Streaming Memory** also tracks storage across time cuts. Its memory law addresses recovery of erased quantum payloads at a fixed deadline and with delayed acknowledgments. [Model](https://github.com/GoGoKo699/Quantum-Streaming-Memory/blob/f13d93a1308ff3c9868e8a64e34da2f7a3904112/science/model.md)
 
 [Download the BibTeX references](references.bib).
+
+## Direction of the affine displacement
+
+The [affine result](../science/affine-memory.md) uses the same chirality prior and Kraus reduction as the unital analysis. It keeps the translation of the identity in the three filtered Pauli blocks. Channel unitarity as in Wallman et al. depends only on the linear part, so it agrees for both examples. The Wehner–Schaffner–Terhal task uses a later basis announcement. Here the later information consists of two physical specimens. Even after solving the average binary test, the receiver must eliminate a possible rotation-invariant difference of pair overlaps. The polar sign calculation supplies this cancellation for a channel of arbitrary orientation. The separate strict staged loss for amplitude damping still uses its axis-specific sign-space proof.

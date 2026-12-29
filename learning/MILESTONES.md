@@ -335,6 +335,8 @@ These 30 milestones trace a three-arrival handedness decision from single-qubit 
 
 **Prerequisites.** [M07](#m07-a-noisy-qubit-channel), [M09](#m09-trace-and-frobenius-norms), [M17](#m17-principal-memory-axes), [M26](#m26-the-exact-minimax-score).
 
+For a general affine memory, trace how the shift enters the filtered identity and changes the gain criterion. Use the matched examples to isolate the effect of rotating only the drift. Explain why the joint sign measurement cancels a possible pair-overlap difference after twirling. [Affine threshold and readout](../science/affine-memory.md)
+
 **Conceptual connection.** Use the three stored-axis gains to diagnose a unital memory. In the spin-zero block, compute the probability of recovering the full logical qubit and determine when that probability is positive.
 
 **Source pointers.** [Memory channels](../science/memory-channels.md) · [Decoded first-gap channel](../science/flagged-polarization-memory.md#the-decoded-first-gap-channel)
@@ -371,6 +373,6 @@ These 30 milestones trace a three-arrival handedness decision from single-qubit 
 
 **Prerequisites.** [M12](#m12-the-full-receiver-model), [M13](#m13-the-chirality-operator), [M26](#m26-the-exact-minimax-score), [M27](#m27-interpreting-the-threshold), [M28](#m28-the-storage-schedule), [M29](#m29-amplitude-damping-and-weak-measurement).
 
-**Conceptual connection.** Separate finite decision utility from asymptotic quantum capacity. Give the charged carrier count and the quantum storage used at each gap.
+**Conceptual connection.** Contrast the arbitrary affine joint optimum with the staged tagged receiver. Identify the access assumptions that allow each score. Separate finite decision utility from asymptotic quantum capacity. Give the charged carrier count and the quantum storage used at each gap.
 
 **Source pointers.** [Exact scores](../science/flagged-polarization-memory.md#exact-scores) · [Mask-only comparison](../science/flagged-polarization-memory.md#arbitrary-first-instruments-and-the-mask-only-comparison) · [Worked loss example](BARTLETT_RUDOLPH_SPEKKENS_BRIDGE.md#two-survivors-and-one-classical-bit)

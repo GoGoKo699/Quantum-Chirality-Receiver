@@ -17,7 +17,7 @@ Unitarity diagnoses usefulness in this model. Constructing the attaining receive
 
 ## Amplitude damping rewards a weak first measurement
 
-Unitality removes affine offsets from the Pauli blocks in the [converse](converse.md). In a nonunital memory the affine term can interact with information gained at the first arrival. Consider amplitude damping with survival probability $`\eta\in[0,1]`$. Its Bloch action is $`r\mapsto Tr+c e_z`$, where $`T=\mathrm{diag}(\sqrt\eta,\sqrt\eta,\eta)`$ and $`c=1-\eta`$.
+The [affine test](affine-memory.md) gives a joint-readout criterion for every calibrated qubit channel. Unitality removes affine offsets from the Pauli blocks in the [converse](converse.md). In a nonunital memory the affine term can interact with information gained at the first arrival. Consider amplitude damping with survival probability $`\eta\in[0,1]`$. Its Bloch action is $`r\mapsto Tr+c e_z`$, where $`T=\mathrm{diag}(\sqrt\eta,\sqrt\eta,\eta)`$ and $`c=1-\eta`$.
 
 For strength $`t\in[0,1]`$, first apply the two-outcome instrument
 

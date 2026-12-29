@@ -32,3 +32,9 @@ For the filter with transmissivities $`x=0.490`$ and $`y=0.509`$, every run uses
 The [exact scores](../science/flagged-polarization-memory.md#the-unequal-transmissivity-example) show that the tagged receiver with a classical second gap succeeds more often than a mask-only receiver that can make a joint final measurement. The quantum capacity of the link is zero at this spectrum. Compare this finite decision, which accepts every trial and asks for one bit, to a communication task that must preserve arbitrary input qubits with fidelity approaching one.
 
 Continue through the [30 milestones](MILESTONES.md). Work from [M10](MILESTONES.md#m10-averaging-a-common-rotation) and [M24](MILESTONES.md#m24-the-singlet-and-triplet-blocks) to [M27](MILESTONES.md#m27-interpreting-the-threshold), [M28](MILESTONES.md#m28-the-storage-schedule), and [M30](MILESTONES.md#m30-the-complete-result).
+
+## A bias that survives averaging
+
+Section II.C leaves every pairwise dot product unchanged by a common rotation. Take two equal-length mirror triples with a nonzero difference between the first two and the first and third overlaps. A receiver whose mean answer contains this difference favors one mirror sign. Averaging over axes cannot repair it. The [affine proof](../science/affine-memory.md#removing-a-possible-bias) uses the singlet phase to show that the optimal branch has zero coefficient on exactly this difference. After the twirl its answer depends only on signed volume.
+
+Compare the [two drift directions](../science/affine-memory.md#same-contraction-opposite-decisions). Rotating the entire apparatus would preserve the inner geometry of its displacement and contraction axes. Moving only the displacement changes which filtered component adds coherently to the stored signal.

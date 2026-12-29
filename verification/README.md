@@ -5,6 +5,7 @@ From the repository root, install NumPy in a Python 3 environment and run the ve
 ```sh
 python -m pip install -r verification/requirements.txt
 python verification/verify.py
+python verification/verify_affine.py
 python verification/verify_flagged_polarization.py
 ```
 
@@ -25,3 +26,7 @@ The first verifier checks the tilted-filter trace-norm formula and the damping-a
 ## Flagged polarization loss
 
 The [polarization verifier](verify_flagged_polarization.py) checks the decoded logical identity, state-independent erasure flags, two-survivor spin effects, the staged measurement, and the comparison with a mask-only decoder. The exact ranges and optimality arguments are in the [flagged-memory theorem](../science/flagged-polarization-memory.md).
+
+## Affine qubit storage
+
+The [affine verifier](verify_affine.py) diagonalizes eight-dimensional operators built directly from the channels and filters. It checks both branches separately for swap parity, pair leakage and chirality response on 64 fixed-seed physical channels and singular cases. The [matched contractions](../science/affine-memory.md#same-contraction-opposite-decisions) give statistics 1.0589 and 0.8829 with witness coefficients 1.00711484 and 0.99175317. The second coefficient describes that one filter. The optimal coefficient there is one, by the theorem. Numerical tolerances apply to matrix identities only.
