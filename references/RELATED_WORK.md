@@ -25,6 +25,10 @@ Oszmaniec, Brod and Galvão give the general cycle-test route to complex Bargman
 
 Collins et al. encode spatial parity in rotationally invariant physical states. Here the label is the orientation of three ordered Bloch vectors under common proper rotations in a Pauli frame. The distinction matters for physical implementations in which the Bloch components are axial spin coordinates. [Phys. Rev. A 72, 022304 (2005)](https://doi.org/10.1103/PhysRevA.72.022304)
 
+## A different label on three outputs
+
+[Qubit Channel Handedness](https://github.com/GoGoKo699/Qubit-Channel-Handedness/blob/812994b0df12df177586c3642a027a9c2784639f/science/visibility.md) supplies the conjugate-channel example and proves the optimized three-call visibility threshold. That calculation uses the [first-slot instrument reduction](../science/converse.md#an-arbitrary-instrument-before-a-unital-memory) with fixed laboratory probes. The [receiver comparison](../science/channel-outputs.md) explains why the output difference has zero overlap with the cyclic coordinate that carries the mirror-triple signal.
+
 ## Amplitude damping and the second gap
 
 The [second-gap proof](../science/amplitude-damping-frontier.md) combines the chirality twirl with a channel-specific Helstrom calculation. Reascos et al. give joint chirality readouts using coherent access to all spins. Wehner, Schaffner and Terhal optimize partial measurements before depolarizing storage for a late classical basis label. Here the affine shift singles out a filter axis, and the receiver has to decide whether it can release the first pair before the last quantum specimen arrives.

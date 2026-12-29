@@ -339,6 +339,8 @@ For a general affine memory, trace how the shift enters the filtered identity an
 
 **Conceptual connection.** Use the three stored-axis gains to diagnose a unital memory. In the spin-zero block, compute the probability of recovering the full logical qubit and determine when that probability is positive.
 
+For [three channel outputs](../science/channel-outputs.md), keep the probes fixed and rotate the device. Explain why the averaged signal has zero chirality overlap, then compare the two decisions at visibility 0.75. [Which systems rotate together?](BARTLETT_RUDOLPH_SPEKKENS_BRIDGE.md#which-systems-rotate-together)
+
 **Source pointers.** [Memory channels](../science/memory-channels.md) · [Decoded first-gap channel](../science/flagged-polarization-memory.md#the-decoded-first-gap-channel)
 
 ### M28 The storage schedule
