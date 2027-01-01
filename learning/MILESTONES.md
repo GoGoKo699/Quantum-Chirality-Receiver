@@ -359,13 +359,13 @@ For [three channel outputs](../science/channel-outputs.md), keep the probes fixe
 
 **Central question.** When does a shift of the Bloch ball make a classical second gap costly?
 
-**Understanding target.** Use the affine Bloch map and the branch coefficient to explain why the best first filter for joint readout aligns with the damping axis. Evaluate the scalar maximization at survival $`2/5`$ and compare with the achievable Bell score.
+**Understanding target.** Use the affine Bloch map and the branch coefficient to explain why the best first filter for joint readout aligns with the damping axis. Evaluate the scalar maximization at survival $`2/5`$ and compare with the achievable Bell score. At survival 1/4 explain why the joint score still improves when a late classical spin question cannot use the memory.
 
 **Prerequisites.** [M07](#m07-a-noisy-qubit-channel), [M08](#m08-a-measurement-with-a-retained-output), [M21](#m21-tracking-the-observable-back-through-memory), [M25](#m25-bounding-every-branch), [M27](#m27-interpreting-the-threshold).
 
 **Conceptual connection.** Explain why the staged receiver would have to distinguish the two Helstrom sign spaces after its first pair measurement. Use the determinant argument to rule out that equality for every interior survival probability.
 
-**Source pointers.** [Staged construction](../science/memory-channels.md#amplitude-damping-rewards-a-weak-first-measurement) · [Exact joint score and strict timing separation](../science/amplitude-damping-frontier.md)
+**Source pointers.** [A late spin question](../science/delayed-spin.md) · [Staged construction](../science/memory-channels.md#amplitude-damping-rewards-a-weak-first-measurement) · [Exact joint score and strict timing separation](../science/amplitude-damping-frontier.md)
 
 ### M30 The complete result
 

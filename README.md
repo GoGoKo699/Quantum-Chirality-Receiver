@@ -34,6 +34,12 @@ The [channel examples](science/memory-channels.md) give two memories with the sa
 
 With one calibrated damping channel across the first gap, the [exact joint score](science/amplitude-damping-frontier.md#score-and-resources) comes from a weak measurement aligned with the damping axis and a final measurement on all three available qubits. At every survival probability between zero and one, this score requires quantum storage through the second gap. The [weighted Bell receiver](science/memory-channels.md#amplitude-damping-rewards-a-weak-first-measurement) uses only a classical record there and beats immediate readout and plain storage when survival exceeds one third.
 
+## Why the later information matters
+
+At survival 1/4 this memory helps a joint chirality receiver but gives **no advantage** in [Delayed Spin Memory](https://github.com/GoGoKo699/Delayed-Spin-Memory), where a classical label specifies one of at least four anticommuting axes. With uniform axes, spin readout gains exactly above survival 1/3. Joint chirality gains at every positive survival.
+
+The [comparison at a common filter strength](science/delayed-spin.md) explains why the thresholds separate. With unit volume and survival 1/4, one explicit receiver reaches 58.7619% success against 58.3333% with a classical first gap.
+
 ## Polarization loss across the first gap
 
 A four-carrier spin-zero memory gives an exact comparison at fixed survival masks. If both polarization transmissivities are positive, a weak first measurement and a staged receiver improve on the classical-first-gap score. At transmissivities $`(x,y)=(0.490,0.509)`$, retaining the two-survivor spin tag beats a receiver that retains every loss mask and may measure jointly in the last slot. The link has zero robust quantum capacity at that spectrum. [Decision theorem](science/flagged-polarization-memory.md) · [Quantum Polarization Loss Coding](https://github.com/GoGoKo699/Quantum-Polarization-Loss-Coding)
@@ -66,6 +72,7 @@ python verification/verify.py
 python verification/verify_affine.py
 python verification/verify_flagged_polarization.py
 python verification/verify_channel_outputs.py
+python verification/check_delayed_spin.py
 ```
 
 The [verification guide](verification/README.md) describes the finite matrix checks. The [proofs](science/README.md) establish the claims across the stated parameter ranges. The qubit-memory results use a calibrated channel. The polarization-memory result uses one common filter with known transmissivities and unknown axes. All three settings assume ideal local operations.

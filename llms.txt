@@ -14,6 +14,7 @@ For general calibrated affine storage, arbitrary joint readout wins precisely wh
 - [Staged receiver](science/receiver.md) gives the weighted Bell measurement, readout, and physical timing.
 - [Channel examples](science/memory-channels.md) give the unital examples and the achievable staged amplitude-damping score.
 - [Amplitude-damping frontier](science/amplitude-damping-frontier.md) proves the exact joint score over arbitrary first-slot instruments and the strict timing separation.
+- [A late spin question and two late quantum inputs](science/delayed-spin.md) explains why joint chirality gains at every positive damping survival, while uniform delayed spin readout gains only above 1/3.
 - [Flagged polarization memory](science/flagged-polarization-memory.md) solves the staged minimax decision with one four-carrier spin-zero block and quantifies the value of keeping the spin tag at fixed masks.
 - [Three channel outputs](science/channel-outputs.md) compares the source with a conjugate-channel decision under fixed product probes. The averaged channel signal has zero chirality overlap. With joint readout the depolarizing threshold is about 0.870698568.
 - [Attribution](references/RELATED_WORK.md) compares the result with established chirality, joint measurement, and noisy-storage work.
