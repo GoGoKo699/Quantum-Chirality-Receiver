@@ -37,3 +37,9 @@ The [affine verifier](verify_affine.py) diagonalizes eight-dimensional operators
 The [channel verifier](verify_channel_outputs.py) integrates the two physical output ensembles directly. Its Euler-angle quadrature uses eight azimuths for each outer rotation and four Gauss–Legendre nodes for the cosine of the middle angle. Entries have degree at most six in rotation elements. The azimuth sums select zero Fourier modes. The remaining even powers of the middle sine reduce to a polynomial of degree at most six in the cosine.
 
 The checks compare two channel scales, test the chirality moments, reproduce both endpoint scores and sample partial first measurements. The [channel comparison](../science/channel-outputs.md) links to the optimization proof. Sampling alone gives no upper bound.
+
+## When the memory axes are uncertain
+
+[Proof](../science/uncertain-memory.md)
+
+Run `python3 verification/check_uncertain_memory.py` from the repository root using Python 3.10 or later. The test averages explicit rotation matrices around the signed coordinate axes and checks the worst-axis visibility of the robust observable at two angle budgets. The final line is `OK`. The finite test illustrates the argument. The general guarantee follows from the proof.

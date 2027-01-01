@@ -17,3 +17,7 @@ The receiver estimates one bit from an ordered stream of three qubits. For a gen
 
 The unital and amplitude-damping theorems assume an exactly known, fixed memory map and ideal receiver operations. The amplitude-damping result compares the two second-gap storage schedules using the same first-gap channel.
 The [flagged-memory result](flagged-polarization-memory.md) assumes known transmissivities, unknown filter axes shared within the block, and a fixed spin-zero encoder and Schur decoder. Its comparison keeps every labeled survival mask in both receivers.
+
+## [When the memory axes are uncertain](uncertain-memory.md)
+
+An uncalibrated unital memory gives uniform chirality advantage exactly when the convex hull of its possible Bloch matrices stays outside the unit Frobenius ball.
