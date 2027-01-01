@@ -51,3 +51,7 @@ Bartlett, Rudolph and Spekkens give the collective rotation twirl and rotation-i
 ## Direction of the affine displacement
 
 The [affine result](../science/affine-memory.md) uses the same chirality prior and Kraus reduction as the unital analysis. It keeps the translation of the identity in the three filtered Pauli blocks. Channel unitarity as in Wallman et al. depends only on the linear part, so it agrees for both examples. The Wehner–Schaffner–Terhal task uses a later basis announcement. Here the later information consists of two physical specimens. Even after solving the average binary test, the receiver must eliminate a possible rotation-invariant difference of pair overlaps. The polar sign calculation supplies this cancellation for a channel of arbitrary orientation. The separate strict staged loss for amplitude damping still uses its axis-specific sign-space proof.
+
+## Delayed spin and joint chirality
+
+[Delayed Spin Memory](https://github.com/GoGoKo699/Delayed-Spin-Memory/blob/5d80a992eb5a9a5269942aa6cc875efb2a1fc3a0/science/damping.md) establishes the three-output bound and the tilted spin encoder for an axis disclosed after storage. The [weighted Bell readout](../science/memory-channels.md#amplitude-damping-rewards-a-weak-first-measurement) supplies the filter weights. The [joint chirality comparison](../science/delayed-spin.md) keeps that filter fixed and tracks how the scalar block enters the final trace norm. No equivalence between optimal staged readout and optimal spin storage is assumed.

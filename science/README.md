@@ -10,6 +10,7 @@ The receiver estimates one bit from an ordered stream of three qubits. For a gen
 | [Staged receiver](receiver.md) | Immediate Pauli strategy, weighted Bell circuit, and channel-axis symmetrization |
 | [Memory channels](memory-channels.md) | Unitarity, same-fidelity examples, and a staged amplitude-damping receiver |
 | [Amplitude damping](amplitude-damping-frontier.md) | Exact joint score and a strict advantage from second-gap quantum storage |
+| [A late spin question](delayed-spin.md) | A common filter and different damping thresholds for delayed spin and joint chirality readout |
 | [Flagged polarization memory](flagged-polarization-memory.md) | One four-carrier block, optimal staged receiver and exact spin-tag comparison |
 | [Three channel outputs](channel-outputs.md) | Why fixed laboratory probes change the depolarizing threshold for joint readout |
 | [Related work](../references/RELATED_WORK.md) | Attribution and problem comparisons |

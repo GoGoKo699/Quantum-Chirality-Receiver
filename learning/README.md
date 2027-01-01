@@ -23,3 +23,13 @@ A noiseless memory can apply any rotation through at most 90 degrees about an un
 **Solution.** At 90 degrees the isotropic average has Bloch matrix I/3 and Frobenius norm below one. At 60 degrees it has matrix 2I/3, whose norm exceeds one. A single calibrated rotation would be reversible in either case.
 
 [Full argument](../science/uncertain-memory.md) · [Check the calculation](../verification/check_uncertain_memory.py)
+
+## Compare the two readouts
+
+Use John Watrous, *The Theory of Quantum Information*, 2018 author manuscript, [§2.2.2](https://cs.uwaterloo.ca/~watrous/TQI/TQI.2.pdf#page=20) for Kraus representations and [§3.1.1](https://cs.uwaterloo.ca/~watrous/TQI/TQI.3.pdf#page=2) for binary discrimination. The [earlier bridge](WATROUS_BRIDGE.md) applies the trace norm to the orientation average. Now ask which registers that norm acts on.
+
+**Exercise.** At survival 1/4 and filter strength 3/4, what prediction would you make if you used only the length of the three filter weights? Test that prediction against a joint measurement of the memory and both later qubits.
+
+**Calculation.** The length is 15/16, below the classical coefficient one. The filtered z block also contains a scalar term. In the joint calculation the sum of the three squared blocks has eigenvalues 681/256 and 57/256. The mean of their square roots exceeds one. A late spin label only asks for one binary decision on the stored qubit, so the same spectral calculation does not describe it. The [comparison](../science/delayed-spin.md) shows where the two descriptions part company.
+
+[Check the physical input triples](../verification/check_delayed_spin.py) · [Return to M29](MILESTONES.md#m29-amplitude-damping-and-weak-measurement)

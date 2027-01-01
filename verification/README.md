@@ -43,3 +43,14 @@ The checks compare two channel scales, test the chirality moments, reproduce bot
 [Proof](../science/uncertain-memory.md)
 
 Run `python3 verification/check_uncertain_memory.py` from the repository root using Python 3.10 or later. The test averages explicit rotation matrices around the signed coordinate axes and checks the worst-axis visibility of the robust observable at two angle budgets. The final line is `OK`. The finite test illustrates the argument. The general guarantee follows from the proof.
+
+## Late information
+
+Run `python verification/check_delayed_spin.py` from the repository root. The script constructs 24 physical orthonormal frames for each handedness, keeps both filter outcomes, applies the damping Kraus operators and diagonalizes the difference of averaged output states. It checks the success for each sign after averaging the rotations. It also tests that using only the Bell coefficient would miss a joint gain at survival 1/4.
+
+```text
+Survival 1/4 with both branches: joint 0.587619300, classical 0.583333333
+48 ordered frames, two endpoint tests and three interior filters passed
+```
+
+The test covers finite instances with volume magnitude one. The [comparison](../science/delayed-spin.md) uses the general proofs for other orientations, the delayed spin bound and the exact joint threshold.
