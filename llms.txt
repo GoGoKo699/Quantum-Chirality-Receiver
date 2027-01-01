@@ -22,3 +22,7 @@ For general calibrated affine storage, arbitrary joint readout wins precisely wh
 
 - [Learning overview](learning/README.md), [Bartlett–Rudolph–Spekkens bridge](learning/BARTLETT_RUDOLPH_SPEKKENS_BRIDGE.md), and [30 milestones](learning/MILESTONES.md).
 - [Reproduction](verification/README.md) documents the executable matrix checks and their scope.
+
+When the memory axes are uncertain
+An uncalibrated unital memory gives uniform chirality advantage exactly when the convex hull of its possible Bloch matrices stays outside the unit Frobenius ball.
+Read science/uncertain-memory.md for the proof, learning/README.md for the exercise and verification/README.md for the check.

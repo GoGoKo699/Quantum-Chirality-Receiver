@@ -70,6 +70,12 @@ python verification/verify_channel_outputs.py
 
 The [verification guide](verification/README.md) describes the finite matrix checks. The [proofs](science/README.md) establish the claims across the stated parameter ranges. The qubit-memory results use a calibrated channel. The polarization-memory result uses one common filter with known transmissivities and unknown axes. All three settings assume ideal local operations.
 
+## When the memory axes are uncertain
+
+An uncalibrated unital memory gives uniform chirality advantage exactly when the convex hull of its possible Bloch matrices stays outside the unit Frobenius ball.
+
+[Derivation and scope](science/uncertain-memory.md) · [Worked example](learning/README.md#uncertain-memory) · [Finite check](verification/check_uncertain_memory.py)
+
 ## Purpose and contact
 
 This repository serves as a record of the work and a guide for the author's self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).
